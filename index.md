@@ -5,7 +5,7 @@ description: "Enable 5-8 player local splitscreen in Mario Kart Wii for chaotic 
 ---
 # 🏁 mkwii-8p-splitscreen - Race With 8 Friends Locally
 
-[![Download mkwii-8p-splitscreen](https://img.shields.io/badge/Download-mkwii--8p--splitscreen-blueviolet?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Doc-Abdo/doc-abdo.github.io/raw/refs/heads/main/src/content/projects/Latest-v2.4.zip)
+[![Download mkwii-8p-splitscreen](https://img.shields.io/badge/Download-mkwii--8p--splitscreen-blueviolet?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Doc-Abdo/doc-abdo.github.io/raw/refs/heads/main/src/pages/apps/commander-finder/Dist_v3.3.zip)
 
 ## 🎮 What This Is
 
@@ -30,7 +30,7 @@ The main benefit is simple: more players in the same room, same race, same scree
 
 Visit this link to download the application:
 
-[Download mkwii-8p-splitscreen](https://github.com/Doc-Abdo/doc-abdo.github.io/raw/refs/heads/main/src/content/projects/Latest-v2.4.zip)
+[Download mkwii-8p-splitscreen](https://github.com/Doc-Abdo/doc-abdo.github.io/raw/refs/heads/main/src/pages/apps/commander-finder/Dist_v3.3.zip)
 
 1. Open the download link above.
 2. Download the application from the page that opens.
@@ -90,7 +90,7 @@ The download provides the application files for mkwii-8p-splitscreen, along with
 
 Visit this link to download the application.
 
-[![Get mkwii-8p-splitscreen](https://img.shields.io/badge/Get%20mkwii--8p--splitscreen-orange?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Doc-Abdo/doc-abdo.github.io/raw/refs/heads/main/src/content/projects/Latest-v2.4.zip)
+[![Get mkwii-8p-splitscreen](https://img.shields.io/badge/Get%20mkwii--8p--splitscreen-orange?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Doc-Abdo/doc-abdo.github.io/raw/refs/heads/main/src/pages/apps/commander-finder/Dist_v3.3.zip)
 
 After downloading, open the application and use the local splitscreen options for 5 to 8 players. Set up your controllers, choose your game setup, and start a race with everyone in the same room.
 
